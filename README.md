@@ -1,6 +1,6 @@
 # @apilki/yandex-market — Postman Collection
 
-**Запросов: 177 · Собрано: 2026-12-25**
+**Запросов: 177 · Собрано: 2026-12-26**
 
 Готовая [Postman Collection v2.1](postman/collection.json) для **Yandex Market Partner API**: 177 запросов — все операции официальной спецификации, по папкам-разделам.
 
